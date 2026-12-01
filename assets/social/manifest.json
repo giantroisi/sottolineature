@@ -1,5 +1,5 @@
 {
-  "source_sha256": "1e23918125a64a11b8151e0c055432bc57dc8ba59c1ee16b1f498a7faef7e65c",
+  "source_sha256": "ffd8c1b26dc717e7f2f93def3a97ef72ddf3afcd147234d77190ddd83ce67b7c",
   "images": {
     "dante-alighieri-inferno-divina-commedia-chiaro.png": "5503c0d5a435740461ebe940413973b6e62fc202afce37678b908ba47676365a",
     "dante-alighieri-inferno-divina-commedia-scuro.png": "0deaa5c93a973f166af9d5ab2052fd16e9e1b360907ec5568e44aabaad970949",
@@ -357,8 +357,8 @@
     "octavio-paz-il-labirinto-della-solitudine-scuro.png": "ca75ecb6aac3d68c3a014630c9c3ab3a9cb7f5a4129308906e889a412415de17",
     "stefan-zweig-novella-degli-scacchi-chiaro.png": "744bc7f38593bcd5e2a53d399193f52c5e96e357e914379ea010469ff5756bdd",
     "stefan-zweig-novella-degli-scacchi-scuro.png": "ccbccb95b8ebb48a5e879be7947382da1e98078be7b16616cf0cb1ba84bc4648",
-    "thomas-mann-la-montagna-incantata-chiaro.png": "5cc04a4749d361cc18b8036a333c19cf0e95989d93d09ba6144c0df8d5b452ae",
-    "thomas-mann-la-montagna-incantata-scuro.png": "9185723af0ed31353ce7d2164149e6376adcde1eca5c20998dd1fce4899d6a35",
+    "thomas-mann-la-montagna-incantata-chiaro.png": "e8ac2dcd3895decb05afc4f9ef5baf9b46b4b92865753687e0fd1bbbec54cfe7",
+    "thomas-mann-la-montagna-incantata-scuro.png": "1ac63832688668acd37a9b13b6e59175921b20948e1c28cc86e77217edf3f848",
     "giovanni-boccaccio-decameron-chiaro.png": "ad16ce8b82952afa59f124c16eb5ceaa812732be12109986bcce64353bb1a153",
     "giovanni-boccaccio-decameron-scuro.png": "11f54165294b837ababa7f20c92af5def5944e6d31f7db2aaf5f09a636c3228a",
     "luigi-pirandello-il-fu-mattia-pascal-chiaro.png": "1ad74ac8badebf68c4b386e51f11267f4cd1582ff7b4f19ba8c33a27afa89617",
