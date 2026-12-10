@@ -1,119 +1,17 @@
 {
   "version": 1,
-  "base": "c0d45ed5dce983392e10ae9bea7d985f1164e3e4",
-  "reason": "Aggiorna testo, contesto e fonte verificata della sola citazione di Thomas Mann da La montagna incantata, conservando URL e data iniziale.",
+  "base": "a3cab8802bf7e8d663bf9dbee844baeedacf9f41",
+  "reason": "Spiegare il significato di perdona e le tre terzine di Francesca nella scheda Dante già pubblicata.",
   "files": {
-    "assets/home-resto.js": {
-      "before": "ffffa56df09c6f006d631045c10dd6723abc074d2a989df17c5b35ee1f0f0971",
-      "after": "69ce076abe804aa9c8b353a68b54bfdfcff695be3cb3cb54d7c6097f2d56f030",
-      "before_mode": "100644",
-      "after_mode": "100644"
-    },
-    "assets/og/thomas-mann-la-montagna-incantata.png": {
-      "before": "ade951f77a2d73554b2bb5a3a13ef3396403cbff1ba8e45214794efe4349a156",
-      "after": "9581c0de122e8e3a28d5ab609396a5f5ecb3f1c1f060db4ff8c8f7c199242359",
-      "before_mode": "100644",
-      "after_mode": "100644"
-    },
-    "assets/social/manifest.json": {
-      "before": "b058149bd2b16de5bffa9c73c8d54bfe6c3cf1529cfddf8b59c9109e91c1732a",
-      "after": "66514ba6c9895ceea35c7457d2dc1be8a547f3c8ab21f4dd590ebb43beda4aa0",
-      "before_mode": "100644",
-      "after_mode": "100644"
-    },
-    "assets/social/thomas-mann-la-montagna-incantata-chiaro.png": {
-      "before": "5cc04a4749d361cc18b8036a333c19cf0e95989d93d09ba6144c0df8d5b452ae",
-      "after": "e8ac2dcd3895decb05afc4f9ef5baf9b46b4b92865753687e0fd1bbbec54cfe7",
-      "before_mode": "100644",
-      "after_mode": "100644"
-    },
-    "assets/social/thomas-mann-la-montagna-incantata-scuro.png": {
-      "before": "9185723af0ed31353ce7d2164149e6376adcde1eca5c20998dd1fce4899d6a35",
-      "after": "1ac63832688668acd37a9b13b6e59175921b20948e1c28cc86e77217edf3f848",
-      "before_mode": "100644",
-      "after_mode": "100644"
-    },
-    "autori/thomas-mann.html": {
-      "before": "eb13c8bf7ce39faf1c8e74c07fb770edac314c38666c377af41e2a0425980fd9",
-      "after": "4b15d2fb4463fa0d5fc0cf73715b1f9f60e6a3c254e38739de97ea482451a25b",
-      "before_mode": "100644",
-      "after_mode": "100644"
-    },
-    "citazioni/6/index.html": {
-      "before": "93d88112aded0698b66cca3a549a21f90680c036cbaf3b6f1b98ec2ab6959c5a",
-      "after": "4a9b12525c173579c4ed581c84f630b59e0fadba710e9340de39d33782a431c9",
-      "before_mode": "100644",
-      "after_mode": "100644"
-    },
-    "citazioni/arundhati-roy-il-dio-delle-piccole-cose-da-un-punto.html": {
-      "before": "3d96c109d0fe8b7bed11547547675450d04424f5aa7780dd446a4a8542a1b25b",
-      "after": "e2aef406e2c889bf67a0f274b09a80b29efa877eaadea47af961363fac2d706a",
-      "before_mode": "100644",
-      "after_mode": "100644"
-    },
-    "citazioni/jose-saramago-le-intermittenze-della-morte.html": {
-      "before": "f8fe6be234c4a1d1c0f320a875c3e7f8741879c0d3eeeaaa884a11fad6b807e0",
-      "after": "0418e31017d5d1e3845ea7c4b0827f7f2a55549f3a56ddc5281511798d0cb792",
-      "before_mode": "100644",
-      "after_mode": "100644"
-    },
-    "citazioni/paulo-coelho-manuale-del-guerriero-della-luce.html": {
-      "before": "b239767ac7206a46b8184447171d788c2273d1352ddf3f94dca0380eeabeefa2",
-      "after": "bd336c03de4399cb53e8d21d6c634136bbc93cd3a4509b496eb825b27056f5c4",
-      "before_mode": "100644",
-      "after_mode": "100644"
-    },
-    "citazioni/seneca-de-brevitate-vitae.html": {
-      "before": "76061def221bc439a97b92ca8421621fc25f1d6809b340f7d345896163751c18",
-      "after": "b0ba96c82a46b5648c0d4f29be76dc935057e0e08d47a2dc073c5a158218e243",
-      "before_mode": "100644",
-      "after_mode": "100644"
-    },
-    "citazioni/thomas-mann-doctor-faustus.html": {
-      "before": "4221c24f14a436566595302d520e42f705ddd536f57138e80364ef67e010ec78",
-      "after": "9e8eea3bbbec704569346b29274167d1676120baf1ec379c7edfb02c1d43c666",
-      "before_mode": "100644",
-      "after_mode": "100644"
-    },
-    "citazioni/thomas-mann-la-montagna-incantata.html": {
-      "before": "1f1658222d66233800be3ec2e50b3eb6d9d7be5cd1cf1f3e18dac30dcf2da15c",
-      "after": "4375ae98c9ccfa47d58dc32ffafe668bce04dbd149e3f010fca00f0f32176f64",
-      "before_mode": "100644",
-      "after_mode": "100644"
-    },
-    "citazioni/thomas-mann-la-morte-a-venezia.html": {
-      "before": "439f14d370ba85ed14d4f5f7544b42f3bb92965d89c73be7679faf77f0b904cb",
-      "after": "043b7ac59303013b8923860b957c5acc8335bb0a00586f539d10ad5c719d0242",
+    "citazioni/dante-alighieri-inferno-divina-commedia.html": {
+      "before": "58182539fd93c0aa7d183fe6c8b7e28445fb9f63181443d15ccc3f65e1a624f5",
+      "after": "88b103c4af41a7ad0aba5af3c096d98ef8584f400cf3d94a7cbcc0c4033e5dfc",
       "before_mode": "100644",
       "after_mode": "100644"
     },
     "data/citazioni.json": {
-      "before": "6cf37bb553708b5d457cb4e3171eaa724bcf7a202fec1cee5ae14492553f0e3e",
-      "after": "3e29be8c6f759a731fbb614fcdee8cc860ddc8a046c84bbe1eec71851cfe1cab",
-      "before_mode": "100644",
-      "after_mode": "100644"
-    },
-    "index.html": {
-      "before": "317d3a9a56a9d657212901b5cf7c97abc529dce9d67188ee26a0817eacd590fb",
-      "after": "7fed47b98a2f28fc433bf5eca7d4a30255d4118563c63b66acab35ef8650e96a",
-      "before_mode": "100644",
-      "after_mode": "100644"
-    },
-    "sitemap-citazioni.xml": {
-      "before": "75065887d8a147410fca569c35ec0e0c381213c1788ba6ff9e540f9c73517668",
-      "after": "c1baf2be72b267989a0c885505e9655c50552015329bebf48b27b71119b8dd22",
-      "before_mode": "100644",
-      "after_mode": "100644"
-    },
-    "temi/tempo.html": {
-      "before": "f89abbee54f6625df58b7779cb93e98fd0feb9b989dab431d595f60475d45e5d",
-      "after": "975c33e0335045fdead68ffb8bac420d3ea29920489983cf040c287f8a688197",
-      "before_mode": "100644",
-      "after_mode": "100644"
-    },
-    "tools/slugs.json": {
-      "before": "508c0ed12d37efc891d4574016090e7c43fd5d21713b7aa9755e92afe3c37a1f",
-      "after": "1b35063d387c4a81abfb59fde8b957359852f13150cb3d25728ec010ca338595",
+      "before": "3e29be8c6f759a731fbb614fcdee8cc860ddc8a046c84bbe1eec71851cfe1cab",
+      "after": "c17293d5ff7d2f1f829433dc0972b90c293efce0fd710769b4e9a978ac5c70d8",
       "before_mode": "100644",
       "after_mode": "100644"
     }
