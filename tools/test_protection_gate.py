@@ -352,7 +352,7 @@ class ProtectionGateTests(unittest.TestCase):
         root = Path(__file__).resolve().parent.parent
         config = json.loads((root / 'data/affiliazioni.json').read_text())
         self.assertEqual(config['amazon_it_tracking_id'], 'sottolineature-21')
-        self.assertEqual(len(config['edizioni']), 135)
+        self.assertEqual(len(config['edizioni']), 136)
         self.assertEqual(len(json.loads((root / 'data/citazioni.json').read_text())), 883)
         for name in ('opere/oscar-wilde-il-ritratto-di-dorian-gray.html',
                      'citazioni/haruki-murakami-norwegian-wood.html', 'autori/goliarda-sapienza.html'):

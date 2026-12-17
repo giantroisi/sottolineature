@@ -1,17 +1,47 @@
 {
   "version": 1,
-  "base": "a3cab8802bf7e8d663bf9dbee844baeedacf9f41",
-  "reason": "Spiegare il significato di perdona e le tre terzine di Francesca nella scheda Dante già pubblicata.",
+  "base": "ca3bf972cd99d948b3fc1626b1da657b06747011",
+  "reason": "Aggiunge una sola edizione affiliata di I miserabili, verificata su opera, citazione e pagina autore.",
   "files": {
-    "citazioni/dante-alighieri-inferno-divina-commedia.html": {
-      "before": "58182539fd93c0aa7d183fe6c8b7e28445fb9f63181443d15ccc3f65e1a624f5",
-      "after": "88b103c4af41a7ad0aba5af3c096d98ef8584f400cf3d94a7cbcc0c4033e5dfc",
+    "autori/victor-hugo.html": {
+      "before": "f835224d9c8bf6e527da8c3f17498b05daa2f287bbefdd1b96cead02126af67e",
+      "after": "cdce3166089061f408156265d6f927c6863fe3de1e4754765b0e72e0033dd33f",
       "before_mode": "100644",
       "after_mode": "100644"
     },
-    "data/citazioni.json": {
-      "before": "3e29be8c6f759a731fbb614fcdee8cc860ddc8a046c84bbe1eec71851cfe1cab",
-      "after": "c17293d5ff7d2f1f829433dc0972b90c293efce0fd710769b4e9a978ac5c70d8",
+    "citazioni/victor-hugo-i-miserabili.html": {
+      "before": "be6112991974bd8261992aac8602ee33cb1ad67184c06e293e05ec92f97fe890",
+      "after": "a0ba99106b9f992b07da505f2f0b367fcb7c0045c9eaacdd831b0b737b4e6c01",
+      "before_mode": "100644",
+      "after_mode": "100644"
+    },
+    "data/affiliazioni.json": {
+      "before": "60185ed0ecb271ed84b71db8a85e1a86d182a36fe8f559060aab058ce58da46d",
+      "after": "295970b8c20087916ad67cd685e33f3ecc7cc273034294bb428171a3c130f5f0",
+      "before_mode": "100644",
+      "after_mode": "100644"
+    },
+    "opere/victor-hugo-i-miserabili.html": {
+      "before": "33ed8ebda4ae8551f4c6a77562ef9646f4ce0a36c7017378ead3e08e4ed8b9ff",
+      "after": "fa7cf29067cd369efa1a4fee189bbe1eaac7fcb6e73fa05266614fcf3b4d2941",
+      "before_mode": "100644",
+      "after_mode": "100644"
+    },
+    "tools/affiliate.py": {
+      "before": "196f2ddb9fd17b41e285a760214a5c73f267506fbdfddd26dce75a3482536d83",
+      "after": "dc7d3db769ce2b4568619a442d38281e6a848ed99651211576cff6256278e3cb",
+      "before_mode": "100644",
+      "after_mode": "100644"
+    },
+    "tools/test_affiliate.py": {
+      "before": "5ec0bc02357b42d5b2f7c3848c50a5e4d47c9ffd1b87f4814794569ffaecf283",
+      "after": "4dcf30b07b8f099b9a162198a3336fa1f121c90f08528a89a8d8ee05a9800e48",
+      "before_mode": "100644",
+      "after_mode": "100644"
+    },
+    "tools/test_protection_gate.py": {
+      "before": "65545712c2c517f09f2357ac9ea065cb7c3d69bc664697e43b1e526edcc35ccb",
+      "after": "93523b8f6e431d5e5676924511115b5cc8d0c146ed3bed1de9b0ba825061dad0",
       "before_mode": "100644",
       "after_mode": "100644"
     }

@@ -2505,6 +2505,20 @@
       "bibliographic_source_url": "https://www.amazon.it/dp/8806216465/",
       "verified_on": "2026-10-20",
       "link_checker_verified_on": "2026-10-20"
+    },
+    {
+      "author": "Victor Hugo",
+      "title": "I miserabili",
+      "asin": "8806222090",
+      "amazon_title": "I miserabili (Vol. 1-2)",
+      "contributors": [{"name": "Victor Hugo", "role": "Autore"}, {"name": "Mario Picchi", "role": "Traduttore"}],
+      "format": "Copertina flessibile",
+      "amazon_url": "https://www.amazon.it/dp/8806222090/?tag=sottolineature-21",
+      "amazon_edition_verified": true,
+      "prime_verified": true,
+      "edition_note": "Einaudi, 2014; italiano; volumi 1 e 2; traduzione di Mario Picchi; ISBN 9788806222093.",
+      "bibliographic_source_url": "https://www.lafeltrinelli.it/miserabili-vol-1-2-libro-victor-hugo/e/9788806222093",
+      "verified_on": "2026-12-17"
     }
   ]
 }
