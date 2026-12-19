@@ -1,47 +1,23 @@
 {
   "version": 1,
-  "base": "ca3bf972cd99d948b3fc1626b1da657b06747011",
-  "reason": "Aggiunge una sola edizione affiliata di I miserabili, verificata su opera, citazione e pagina autore.",
+  "base": "68174577cd492a5ff3e3c13a1b5cd39c1141cb73",
+  "reason": "Corregge il conteggio fisso e i riferimenti alla dimensione della raccolta nella sola introduzione del tema Verità.",
   "files": {
-    "autori/victor-hugo.html": {
-      "before": "f835224d9c8bf6e527da8c3f17498b05daa2f287bbefdd1b96cead02126af67e",
-      "after": "cdce3166089061f408156265d6f927c6863fe3de1e4754765b0e72e0033dd33f",
+    "CLAUDE.md": {
+      "before": "5e9a1c77b16a733aa5bc84032c3fae7998758657e5c097f133a482d47039ffa9",
+      "after": "f3323467616c39d9cada229d4a24efad3e045effdd4063ec93f34501cf2fdf66",
       "before_mode": "100644",
       "after_mode": "100644"
     },
-    "citazioni/victor-hugo-i-miserabili.html": {
-      "before": "be6112991974bd8261992aac8602ee33cb1ad67184c06e293e05ec92f97fe890",
-      "after": "a0ba99106b9f992b07da505f2f0b367fcb7c0045c9eaacdd831b0b737b4e6c01",
+    "data/hub_intros.json": {
+      "before": "3ee2301a192ee7ecacb6213257b90d680b75474fa502521167f0c914dd596ea7",
+      "after": "2cfcf69baf451cc46795e9707ce9448d66ccc90ea863943d44d269dd5d42f64d",
       "before_mode": "100644",
       "after_mode": "100644"
     },
-    "data/affiliazioni.json": {
-      "before": "60185ed0ecb271ed84b71db8a85e1a86d182a36fe8f559060aab058ce58da46d",
-      "after": "295970b8c20087916ad67cd685e33f3ecc7cc273034294bb428171a3c130f5f0",
-      "before_mode": "100644",
-      "after_mode": "100644"
-    },
-    "opere/victor-hugo-i-miserabili.html": {
-      "before": "33ed8ebda4ae8551f4c6a77562ef9646f4ce0a36c7017378ead3e08e4ed8b9ff",
-      "after": "fa7cf29067cd369efa1a4fee189bbe1eaac7fcb6e73fa05266614fcf3b4d2941",
-      "before_mode": "100644",
-      "after_mode": "100644"
-    },
-    "tools/affiliate.py": {
-      "before": "196f2ddb9fd17b41e285a760214a5c73f267506fbdfddd26dce75a3482536d83",
-      "after": "dc7d3db769ce2b4568619a442d38281e6a848ed99651211576cff6256278e3cb",
-      "before_mode": "100644",
-      "after_mode": "100644"
-    },
-    "tools/test_affiliate.py": {
-      "before": "5ec0bc02357b42d5b2f7c3848c50a5e4d47c9ffd1b87f4814794569ffaecf283",
-      "after": "4dcf30b07b8f099b9a162198a3336fa1f121c90f08528a89a8d8ee05a9800e48",
-      "before_mode": "100644",
-      "after_mode": "100644"
-    },
-    "tools/test_protection_gate.py": {
-      "before": "65545712c2c517f09f2357ac9ea065cb7c3d69bc664697e43b1e526edcc35ccb",
-      "after": "93523b8f6e431d5e5676924511115b5cc8d0c146ed3bed1de9b0ba825061dad0",
+    "temi/verita.html": {
+      "before": "876dad66d33e034b2b91df267da4d22667159f0d2cc8e59c7904c4ced9f40f04",
+      "after": "e817daa26dcd4a35ed70ac422f5926bd01dcdeab88abff9b85cf538c07feddaa",
       "before_mode": "100644",
       "after_mode": "100644"
     }

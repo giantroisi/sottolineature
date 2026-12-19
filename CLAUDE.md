@@ -53,6 +53,10 @@ Ogni scarto va motivato in `LOG.md`, non semplicemente omesso.
 
 ## Roadmap
 
+### Tema Verità · correzione dell’introduzione (2026-12-19)
+
+Lotto locale da verificare prima di qualsiasi rilascio. L’introduzione del solo tema Verità elimina il vecchio conteggio e i riferimenti alla dimensione della raccolta. Il contatore generato resta a 151 citazioni.
+
 Aggiornata: 2026-10-29.
 
 ### Verifica delle fonti — esperimento su due citazioni (2026-10-29)
