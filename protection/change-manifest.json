@@ -1,23 +1,17 @@
 {
   "version": 1,
-  "base": "68174577cd492a5ff3e3c13a1b5cd39c1141cb73",
-  "reason": "Corregge il conteggio fisso e i riferimenti alla dimensione della raccolta nella sola introduzione del tema Verità.",
+  "base": "fff12abb22e77d9daeea7231252a1623d28f39c3",
+  "reason": "Registra la sola rettifica autorizzata per il rilascio del tema Verità documentato dalla PR #12.",
   "files": {
-    "CLAUDE.md": {
-      "before": "5e9a1c77b16a733aa5bc84032c3fae7998758657e5c097f133a482d47039ffa9",
-      "after": "f3323467616c39d9cada229d4a24efad3e045effdd4063ec93f34501cf2fdf66",
+    "tools/ci_safety.py": {
+      "before": "c3be31162528d78b6a66a55041d45076606f024c1a3ff5d382b962d0531b06d2",
+      "after": "de2a29329aac18097338ef5a905245504bf1c0904771c812dce4e880a7ebcfa6",
       "before_mode": "100644",
       "after_mode": "100644"
     },
-    "data/hub_intros.json": {
-      "before": "3ee2301a192ee7ecacb6213257b90d680b75474fa502521167f0c914dd596ea7",
-      "after": "2cfcf69baf451cc46795e9707ce9448d66ccc90ea863943d44d269dd5d42f64d",
-      "before_mode": "100644",
-      "after_mode": "100644"
-    },
-    "temi/verita.html": {
-      "before": "876dad66d33e034b2b91df267da4d22667159f0d2cc8e59c7904c4ced9f40f04",
-      "after": "e817daa26dcd4a35ed70ac422f5926bd01dcdeab88abff9b85cf538c07feddaa",
+    "tools/test_ci_safety.py": {
+      "before": "f1115a40abc93c72b94364e5d5a6feaf3cc5159d4a7c954ea162a2610ff62a43",
+      "after": "348fd2a390706a5ff852fb84d15c1f0531ab5acfebae4ad0aff5596eeb679818",
       "before_mode": "100644",
       "after_mode": "100644"
     }

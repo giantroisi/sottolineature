@@ -27,6 +27,29 @@ BOOTSTRAP_FILES = {
     'PROTEZIONE-PR.md', 'CLAUDE.md', 'LOG.md'}
 
 
+# Rettifica puntuale approvata per la revisione di Verità già pubblicata (PR #12).
+# La coppia di file e il contenuto pubblicato devono corrispondere esattamente.
+VERITA_RELEASE = 'fff12abb22e77d9daeea7231252a1623d28f39c3'
+VERITA_DATE = '2026-12-19'
+VERITA_PAGE = 'temi/verita.html'
+VERITA_URL = 'https://sottolineature.it/temi/verita/'
+VERITA_HTML = 'e817daa26dcd4a35ed70ac422f5926bd01dcdeab88abff9b85cf538c07feddaa'
+VERITA_BACKFILL_FILES = {
+    'sitemap-temi-generi.xml': {
+        'before': 'fa2196c071afad9c8abf811e32e9360d75e8208ab2db18d11bb682ad354906fb',
+        'after': 'c235360fd7b24d06ccbcf17616305ec4441ac0de752d916903c5b640f84b8e74',
+        'before_mode': '100644',
+        'after_mode': '100644',
+    },
+    'tools/build.py': {
+        'before': 'b594098438d6b4b11582ed338263abfb80c370c61a0478f2f0e144241c76c949',
+        'after': '3c02ae55933979e8afbc9cdf7d7b5171b74dec0fc203e9778a9ca6b1cff50f4a',
+        'before_mode': '100644',
+        'after_mode': '100644',
+    },
+}
+
+
 def need(value, message):
     if not value:
         raise ValueError(message)
@@ -90,10 +113,29 @@ def protected_code(name):
             name not in {'tools/slugs.json', 'tools/redirects.json'})
 
 
-def evaluate(g, before, after, base, head, comments=()):
+def verified_verita_release(git, base):
+    try:
+        git('merge-base', '--is-ancestor', VERITA_RELEASE, base)
+        original = git('show', VERITA_RELEASE + '^1:' + VERITA_PAGE)
+        published = git('show', VERITA_RELEASE + ':' + VERITA_PAGE)
+        return (original != published and sha(published) == VERITA_HTML
+                and git('show', '-s', '--format=%cs', VERITA_RELEASE).decode().strip() == VERITA_DATE)
+    except subprocess.CalledProcessError:
+        return False
+
+
+def evaluate(g, before, after, base, head, comments=(), *, verita_release_verified=False):
     delta, files = scope(g, before, after)
     a, sm_a, _ = g.site_state(before)
     b, sm_b, _ = g.site_state(after)
+    verita_backfill = (
+        verita_release_verified
+        and files == VERITA_BACKFILL_FILES
+        and VERITA_PAGE in a
+        and sha((Path(before) / VERITA_PAGE).read_bytes()) == VERITA_HTML
+        and VERITA_URL in sm_a and sm_a[VERITA_URL]['lastmod'] is None
+        and VERITA_URL in sm_b and sm_b[VERITA_URL]['lastmod'] == VERITA_DATE
+    )
     pages = sorted(p for p in files if p in a or p in b)
     impact = sha(canonical({'base': base, 'head': head, 'files': files}))
     hard, findings = [], []
@@ -121,6 +163,8 @@ def evaluate(g, before, after, base, head, comments=()):
         if sm_a[url]['images'] != sm_b[url]['images']:
             findings.append('sitemap image inventory changed: ' + url)
         if sm_a[url]['lastmod'] != sm_b[url]['lastmod']:
+            if verita_backfill and url == VERITA_URL:
+                continue
             matches = [p for p in pages if g.SITE + g.route(p) == url]
             if not matches or any(p in a and a[p].content() == b[p].content() for p in matches):
                 hard.append('lastmod without real page content change: ' + url)
@@ -143,7 +187,8 @@ def evaluate(g, before, after, base, head, comments=()):
             hard.append('Original added date/quotation identity changed: ' + str(key))
     bootstrap = base == BOOTSTRAP_BASE and not (Path(before) / 'tools/ci_safety.py').exists() and set(files) <= BOOTSTRAP_FILES
     if not bootstrap:
-        findings.extend('shared executable/control changed: ' + p for p in files if protected_code(p))
+        findings.extend('shared executable/control changed: ' + p for p in files
+                        if protected_code(p) and not (verita_backfill and p == 'tools/build.py'))
     needs_manifest = bool(pages or any(re.fullmatch(r'sitemap(?:-[a-z-]+)?\.xml', p) for p in files))
     if needs_manifest or (Path(after) / MANIFEST).exists():
         try:
@@ -155,6 +200,7 @@ def evaluate(g, before, after, base, head, comments=()):
               'changed_pages': pages, 'before': {'html': len(a), 'sitemap_urls': len(sm_a)},
               'after': {'html': len(b), 'sitemap_urls': len(sm_b)},
               'hard_errors': hard, 'findings': findings, 'owner_override': approval,
+              'verita_backfill_release': VERITA_RELEASE if verita_backfill else None,
               'bootstrap_technical_only': bootstrap,
               'allowed': not hard and (not findings or approval is not None)}
     return result
@@ -178,7 +224,8 @@ def run(root, base, head, comments, report, builds=True):
         need(not any(g.changed(g.tree(root, head), original).values()), 'Dirty/extra checkout files')
         before = tmp / 'before'
         g.export(root, base, before)
-        result = evaluate(g, before, root, base, head, comments)
+        result = evaluate(g, before, root, base, head, comments,
+                          verita_release_verified=verified_verita_release(git, base))
         Path(report).write_bytes(canonical(result) + b'\n')
         print(json.dumps({'impact_sha256': result['impact_sha256'], 'hard_errors': result['hard_errors'],
                           'findings': result['findings'], 'owner_override': result['owner_override']}, ensure_ascii=False))

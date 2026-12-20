@@ -5,6 +5,7 @@ from pathlib import Path
 import shutil
 import tempfile
 import unittest
+from unittest.mock import patch
 
 import ci_safety as ci
 import protection_gate as g
@@ -81,6 +82,43 @@ class CiSafetyTests(unittest.TestCase):
         self.f.write('sitemap-citazioni.xml', self.f.sitemap(date='2026-10-20'))
         self.manifest()
         self.assertFalse(self.evaluate()['allowed'])
+
+    def test_verita_backfill_requires_proven_release_and_exact_changes(self):
+        page = self.f.page('verita', url=ci.VERITA_URL)
+        sitemap = (b'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+                   b'<url><loc>' + ci.VERITA_URL.encode() + b'</loc></url></urlset>')
+        files = {ci.VERITA_PAGE: page, 'sitemap-temi-generi.xml': sitemap,
+                 'tools/build.py': b'# TEST published generator'}
+        for path, data in files.items():
+            self.f.write(path, data)
+            old = self.before / path
+            old.parent.mkdir(parents=True, exist_ok=True)
+            old.write_bytes(data)
+        updated = sitemap.replace(b'</loc>', b'</loc><lastmod>2026-12-19</lastmod>')
+        self.f.write('sitemap-temi-generi.xml', updated)
+        self.f.write('tools/build.py', b'# TEST exact generator update')
+        self.manifest()
+        _, contract = ci.scope(g, self.before, self.f.root)
+        def evaluate_candidate(released=True):
+            return ci.evaluate(g, self.before, self.f.root, self.base, self.head,
+                               verita_release_verified=released)
+
+        with patch.object(ci, 'VERITA_HTML', ci.sha(page)), patch.object(ci, 'VERITA_BACKFILL_FILES', contract):
+            result = evaluate_candidate()
+            self.assertTrue(result['allowed'], result)
+            self.assertEqual(result['verita_backfill_release'], ci.VERITA_RELEASE)
+            self.assertFalse(evaluate_candidate(released=False)['allowed'])
+
+            for path, changed, expected in (
+                ('tools/build.py', b'# TEST different generator', b'# TEST exact generator update'),
+                ('sitemap-temi-generi.xml', updated.replace(b'2026-12-19', b'2026-12-20'), updated),
+                ('sitemap-citazioni.xml', self.f.sitemap(date='2026-12-19'), self.f.sitemap()),
+            ):
+                with self.subTest(path=path):
+                    self.f.write(path, changed)
+                    self.manifest()
+                    self.assertFalse(evaluate_candidate()['allowed'])
+                    self.f.write(path, expected)
 
     def test_canonical_changed_blocked(self):
         self.f.write('citazioni/uno.html', self.f.page('uno', url='https://example.invalid/other/'))
