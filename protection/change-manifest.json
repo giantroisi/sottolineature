@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "base": "fff12abb22e77d9daeea7231252a1623d28f39c3",
-  "reason": "Registra la sola rettifica autorizzata per il rilascio del tema Verità documentato dalla PR #12.",
+  "base": "7a13d50d37f3dc0040c653d49f4514c8da2f29ae",
+  "reason": "Aggiunge il solo lastmod di Verità per la revisione editoriale del 19 dicembre 2026 già pubblicata con la PR #12.",
   "files": {
-    "tools/ci_safety.py": {
-      "before": "c3be31162528d78b6a66a55041d45076606f024c1a3ff5d382b962d0531b06d2",
-      "after": "de2a29329aac18097338ef5a905245504bf1c0904771c812dce4e880a7ebcfa6",
+    "sitemap-temi-generi.xml": {
+      "before": "fa2196c071afad9c8abf811e32e9360d75e8208ab2db18d11bb682ad354906fb",
+      "after": "c235360fd7b24d06ccbcf17616305ec4441ac0de752d916903c5b640f84b8e74",
       "before_mode": "100644",
       "after_mode": "100644"
     },
-    "tools/test_ci_safety.py": {
-      "before": "f1115a40abc93c72b94364e5d5a6feaf3cc5159d4a7c954ea162a2610ff62a43",
-      "after": "348fd2a390706a5ff852fb84d15c1f0531ab5acfebae4ad0aff5596eeb679818",
+    "tools/build.py": {
+      "before": "b594098438d6b4b11582ed338263abfb80c370c61a0478f2f0e144241c76c949",
+      "after": "3c02ae55933979e8afbc9cdf7d7b5171b74dec0fc203e9778a9ca6b1cff50f4a",
       "before_mode": "100644",
       "after_mode": "100644"
     }

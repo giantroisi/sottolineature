@@ -266,6 +266,9 @@ def main():
         citazioni_urls.append(('/citazioni/' + slug + '/', lastmod,
                                social_images.sitemap_images(slug, qp.SITE_URL)))
 
+    # Data della revisione editoriale del tema Verità pubblicata il 19 dicembre.
+    topic_lastmod = {'verita': '2026-12-19'}
+
     sitemap_groups = [
         ('sitemap-pagine.xml', [
             ('/', ''), ('/metodo/', ''), ('/privacy/', ''),
@@ -282,7 +285,8 @@ def main():
         ('sitemap-opere.xml', [('/opere/' + o + '/', '') for o in op_status]),
         ('sitemap-raccolte.xml', [('/raccolte/' + r + '/', '') for r in rc_status]),
         ('sitemap-temi-generi.xml', (
-            [('/temi/' + c + '/', '') for c in indexable_temi] +
+            [('/temi/' + c + '/', '<lastmod>' + topic_lastmod[c] + '</lastmod>' if c in topic_lastmod else '')
+             for c in indexable_temi] +
             [('/generi/' + g + '/', '') for g in indexable_generi]
         )),
     ]
