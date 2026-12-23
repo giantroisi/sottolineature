@@ -1,17 +1,23 @@
 {
   "version": 1,
-  "base": "f1ed863d45adb5794fc25d1dbc1c9e67046ae7ee",
-  "reason": "Precisa edizione e locus della citazione di Nora; identifica la trascrizione italiana cui risale il rinvio a p. 87.",
+  "base": "fbfac413e91b771d87769a178053fbde95c4b8d0",
+  "reason": "Rimando alla frase della volpe nel solo commento della citazione del capitolo IV del Piccolo principe",
   "files": {
-    "citazioni/henrik-ibsen-casa-di-bambola.html": {
-      "before": "5fc3ea07c63694e2c5711a6b3f202ce60214624e64790c865e654ee318bd9cf5",
-      "after": "5f4799cf868163fbd62a9dc047873445784db559e2de9261c8844be9fa03a214",
+    "citazioni/antoine-de-saint-exupery-il-piccolo-principe-quando-parlate-loro.html": {
+      "before": "636690e623c1fdaba5ce44db2e540b65bb68cf7497153a9462b5ef9a11b4bb05",
+      "after": "cbbf092c21fcd6b257e1aa4c32700a712c587bc0e1ca8acb82028818c7933660",
       "before_mode": "100644",
       "after_mode": "100644"
     },
     "data/citazioni.json": {
-      "before": "c17293d5ff7d2f1f829433dc0972b90c293efce0fd710769b4e9a978ac5c70d8",
-      "after": "606610c4631e9cc8937207cb808405dbd0cf3acfd08bdf85108a13f13c1268d9",
+      "before": "606610c4631e9cc8937207cb808405dbd0cf3acfd08bdf85108a13f13c1268d9",
+      "after": "a1981a871f042224c2c8ae7f5adf62c34e511d69361ebecbc45137fb5b4166b9",
+      "before_mode": "100644",
+      "after_mode": "100644"
+    },
+    "tools/generate_quote_pages.py": {
+      "before": "e1b3b91d35ebda954d9d2bb678c5566f46f57dc94512243c3a38e39c193d4d73",
+      "after": "66e5f6200ac9d2609afb90c35a6dc428003578ae8312a296f4a8cf8a42906009",
       "before_mode": "100644",
       "after_mode": "100644"
     }

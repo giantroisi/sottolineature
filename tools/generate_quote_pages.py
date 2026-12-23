@@ -740,12 +740,29 @@ def riga_di_citazione(q):
     return riga
 
 
+def render_context(q, slug):
+    context = q['context']
+    if 'context_link' in q:
+        link = q['context_link']
+        if not isinstance(link, dict) or set(link) != {'url', 'text'}:
+            raise ValueError(f'Link nel commento non valido: {slug}')
+        url, text = link['url'], link['text']
+        if (not isinstance(url, str)
+                or not re.fullmatch(re.escape(SITE_URL) + r'/citazioni/[a-z0-9]+(?:-[a-z0-9]+)*/', url)
+                or not isinstance(text, str) or not text.strip() or context.count(text) != 1):
+            raise ValueError(f'URL o testo del link nel commento non valido: {slug}')
+        prefix, _, suffix = context.partition(text)
+        anchor = f'<a class="contextual-link" href="{html.escape(url)}">{html.escape(text)}</a>'
+        return f'<p class="card-context sans">{html.escape(prefix)}{anchor}{html.escape(suffix)}</p>'
+    return '<p class="card-context sans">' + html.escape(context) + '</p>' if context else ''
+
+
 def render_page(q, slug, same_author, same_theme, opera_map=None, raccolta_map=None,
                 sibling_slugs=None):
     quote_esc = html.escape(q['quote'])
     author_esc = html.escape(q['author'])
     title_esc = html.escape(q['title'])
-    context_html = ('<p class="card-context sans">' + html.escape(q['context']) + '</p>') if q['context'] else ''
+    context_html = render_context(q, slug)
 
     # Blocco fonte (Fase 3 SEO.md): compare solo se c'e' almeno un campo
     # verificato. Mai un campo vuoto "riempito" con un placeholder — un
